@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MIDK Flex</title>
+  <meta name="description" content="MIDK Flex - catalogue vidéo statique compatible Netlify" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<div id="passwordGate" class="password-gate" aria-modal="true" role="dialog">
+  <div class="password-card">
+    <div class="lock-logo"><span>MIDK</span><b>FLEX</b></div>
+    <h1>Accès protégé</h1>
+    <p>Entrez le mot de passe pour accéder au catalogue.</p>
+    <form id="passwordForm">
+      <input id="passwordInput" type="password" placeholder="Mot de passe" autocomplete="current-password" />
+      <button type="submit">Entrer</button>
+    </form>
+    <small id="passwordError" aria-live="polite"></small>
+  </div>
+</div>
+<header class="topbar">
+  <a class="brand" href="/"><span>MIDK</span><b>FLEX</b></a>
+  <nav class="nav" id="nav"></nav>
+  <button class="menu" id="menuBtn" aria-label="Ouvrir le menu">☰</button>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <h1>MIDK Flex</h1>
+    </div>
+    <div class="searchBox">
+      <input id="search" type="search" placeholder="Rechercher un film…" autocomplete="off" />
+      <span id="count"></span>
+    </div>
+  </section>
+  <section class="section" id="recentSection">
+    <div class="sectionHead"><h2>Derniers ajouts</h2><a href="#catalogue">Tout voir</a></div>
+    <div class="rail" id="recentRail"></div>
+  </section>
+  <section class="section" id="catalogue">
+    <div class="sectionHead"><h2>Catalogue</h2><select id="categorySelect"><option value="all">Toutes catégories</option></select></div>
+    <div class="grid" id="grid"></div>
+  </section>
+</main>
+<footer class="footer">MIDK Flex</footer>
+<script src="/app.js"></script>
+</body>
+</html>
